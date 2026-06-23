@@ -1,0 +1,9 @@
+/
+├── index.html        ← main app shell
+├── manifest.json     ← PWA manifest
+├── sw.js             ← service worker (offline support)
+├── icons/
+│   ├── icon-180.png  ← iOS touch icon
+│   ├── icon-192.png  ← Android / manifest
+│   └── icon-512.png  ← manifest large
+└── splash/           ← (optional) iOS splash screens
